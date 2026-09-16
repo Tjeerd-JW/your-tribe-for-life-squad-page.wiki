@@ -37,3 +37,17 @@ antwoord rowan over maarten: Denk maar dat is ook voor het hele team zo, dat we 
 4. Waar ben je trots op?
 
 antwoord rowan over maarten: Dat je goed het design heb gemaakt waar we aan proberen te houden.
+
+Maarten over Rowan
+
+Hoe heb je mij als teamlid ervaren?
+Ik het samenwerken met Rowan best prettig. De takenverdeling aan het begin van de sprint ging erg goed. We wisten precies wat we konden doen. Hij was altijd aanwezig tijdens de lessen en goed bereikbaar op teams.
+
+2. Welke tips heb je voor mij?
+Ik had gehoopt dat hij wat eerder liet weten toen hij vastliep met een issue. Dan had ik hem eerder kunnen helpen zodat hij weer verder kon met andere issues.
+
+3. Wat zou ik moeten veranderen om prettiger samen te werken?
+Eigenlijk hetzelfde als bij de vorige vraag. De communicatie was best goed, maar de communicatie over de obstakels kon beter.
+
+4. Waar ben je trots op?
+Ik ben trots op ons als team dat we zo goed en zo snel een nieuwe framework hebben geleerd en een mooi idee in code konden uitwerken.
