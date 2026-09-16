@@ -43,6 +43,9 @@ Maarten over Rowan
 Hoe heb je mij als teamlid ervaren?
 Ik het samenwerken met Rowan best prettig. De takenverdeling aan het begin van de sprint ging erg goed. We wisten precies wat we konden doen. Hij was altijd aanwezig tijdens de lessen en goed bereikbaar op teams.
 
+
+
+
 2. Welke tips heb je voor mij?
 Ik had gehoopt dat hij wat eerder liet weten toen hij vastliep met een issue. Dan had ik hem eerder kunnen helpen zodat hij weer verder kon met andere issues.
 
