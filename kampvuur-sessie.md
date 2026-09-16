@@ -24,9 +24,16 @@ camel casing met naamgeving in de js bestanden.
 
 1. Hoe heb je mij als teamlid ervaren
 
+antwoord rowan over maarten: Ik vind je erg goed doel gericht en duidelijk met wat je bedoelt.
+
 2. Welke tips heb je voor mij
+
+antwoord rowan over maarten: Als je een pull request approved dat je het ook direct mag mergen en de branch deleten.
 
 3. Wat zou ik moeten veranderen om prettiger samen te werken
 
+antwoord rowan over maarten: Denk maar dat is ook voor het hele team zo, dat we de daily standup zijn vergeten, dus soms niet weten wat een ander doet.
+
 4. Waar ben je trots op?
 
+antwoord rowan over maarten: Dat je goed het design heb gemaakt waar we aan proberen te houden.
