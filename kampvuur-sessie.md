@@ -67,7 +67,6 @@ Ik ben trots op ons als team dat we zo goed en zo snel een nieuwe framework hebb
 
 ## Tjeerd over Maarten
 
-
 1. Hoe heb je mij als teamlid ervaren
 
 2. Welke tips heb je voor mij
@@ -78,8 +77,15 @@ Ik ben trots op ons als team dat we zo goed en zo snel een nieuwe framework hebb
 
 ## Maarten over Tjeerd
 
-## Rowan over Tjeerd
+1. Hoe heb je mij als teamlid ervaren
 
+2. Welke tips heb je voor mij
+
+3. Wat zou ik moeten veranderen om prettiger samen te werken
+
+4. Waar ben je trots op?
+
+## Rowan over Tjeerd
 
 1. Hoe heb je mij als teamlid ervaren
 
