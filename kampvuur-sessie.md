@@ -22,6 +22,8 @@ camel casing met naamgeving in de js bestanden.
 
 2. Individuele feedback Geef feedback aan teamleden
 
+## Rowan over Maarten
+
 1. Hoe heb je mij als teamlid ervaren
 
 antwoord rowan over maarten: Ik vind je erg goed doel gericht en duidelijk met wat je bedoelt.
@@ -38,12 +40,10 @@ antwoord rowan over maarten: Denk maar dat is ook voor het hele team zo, dat we 
 
 antwoord rowan over maarten: Dat je goed het design heb gemaakt waar we aan proberen te houden.
 
-Maarten over Rowan
+## Maarten over Rowan
 
 Hoe heb je mij als teamlid ervaren?
 Ik het samenwerken met Rowan best prettig. De takenverdeling aan het begin van de sprint ging erg goed. We wisten precies wat we konden doen. Hij was altijd aanwezig tijdens de lessen en goed bereikbaar op teams.
-
-
 
 
 2. Welke tips heb je voor mij?
@@ -54,3 +54,37 @@ Eigenlijk hetzelfde als bij de vorige vraag. De communicatie was best goed, maar
 
 4. Waar ben je trots op?
 Ik ben trots op ons als team dat we zo goed en zo snel een nieuwe framework hebben geleerd en een mooi idee in code konden uitwerken.
+
+## Tjeerd over Rowan
+
+1. Hoe heb je mij als teamlid ervaren
+
+2. Welke tips heb je voor mij
+
+3. Wat zou ik moeten veranderen om prettiger samen te werken
+
+4. Waar ben je trots op?
+
+## Tjeerd over Maarten
+
+
+1. Hoe heb je mij als teamlid ervaren
+
+2. Welke tips heb je voor mij
+
+3. Wat zou ik moeten veranderen om prettiger samen te werken
+
+4. Waar ben je trots op?
+
+## Maarten over Tjeerd
+
+## Rowan over Tjeerd
+
+
+1. Hoe heb je mij als teamlid ervaren
+
+2. Welke tips heb je voor mij
+
+3. Wat zou ik moeten veranderen om prettiger samen te werken
+
+4. Waar ben je trots op?
