@@ -59,21 +59,37 @@ Ik ben trots op ons als team dat we zo goed en zo snel een nieuwe framework hebb
 
 1. Hoe heb je mij als teamlid ervaren
 
+Ik vind samenwerken met Rowan fijn net zoals toen wij dat deden in ADconnect
+
 2. Welke tips heb je voor mij
+
+Dat je niet direct een issue had geschreven over de footer fallback content die niet werkten.
 
 3. Wat zou ik moeten veranderen om prettiger samen te werken
 
+Ons houden aan de daily standup
+
 4. Waar ben je trots op?
+
+Ik ben trots op je detail page werk
 
 ## Tjeerd over Maarten
 
 1. Hoe heb je mij als teamlid ervaren
 
+Goeie communicatie en fijn dat je dingen via teams stuurde toen ik ziek was.
+
 2. Welke tips heb je voor mij
+
+Meer werken in user stories en het project board(geld overgens voor iedereen)
 
 3. Wat zou ik moeten veranderen om prettiger samen te werken
 
+Ons houden aan de daily standup
+
 4. Waar ben je trots op?
+
+Ik vind dat je goed gedesigned heb
 
 ## Maarten over Tjeerd
 
